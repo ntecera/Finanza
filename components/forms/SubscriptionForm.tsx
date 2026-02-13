@@ -37,7 +37,7 @@ export function SubscriptionForm({
         cost: initialData?.cost || 0,
         currency: initialData?.currency || 'USD',
         billing_cycle: initialData?.billing_cycle || 'monthly',
-        category: initialData?.category || 'Other',
+        category: initialData?.category || 'Entretenimiento',
         next_billing_date: initialData?.next_billing_date || '',
         is_active: initialData?.is_active ?? true,
     });
